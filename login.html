@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вход - Книгообмен</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a href="index.html" class="header__logo">Книгообмен</a>
+        <nav class="header__nav">
+          <a href="index.html">Главная</a>
+          <a href="register.html" class="header__login">Регистрация</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="auth">
+      <div class="auth__container">
+        <div class="auth__card">
+          <h2>Вход</h2>
+          <form id="loginForm">
+            <input type="email" id="loginEmail" placeholder="Email" required />
+            <input type="text" id="loginPassword" placeholder="Пароль" required />
+            <button type="submit" class="btn btn--primary">Войти</button>
+          </form>
+          <p class="auth__link">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__logo">Книгообмен</div>
+          <p>Обменивайтесь книгами с удовольствием</p>
+          <a href="tel:+78000001122" class="footer__phone">+7 800 000 11 22</a>
+        </div>
+        <div class="footer__copy"><p>© 2026 Книгообмен. Все права защищены.</p></div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

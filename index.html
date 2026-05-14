@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Книгообмен - Обмен книгами бесплатно</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a href="index.html" class="header__logo">Книгообмен</a>
+        <nav class="header__nav">
+          <a href="index.html">Главная</a>
+          <a href="index.html#books">Книги</a>
+          <a href="index.html#steps">Как это работает</a>
+          <a href="index.html#about">О нас</a>
+          <a href="register.html" class="header__login" id="loginBtn">Войти</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="banner">
+      <div class="container banner__container">
+        <div class="banner__content">
+          <h1>Обменивайтесь книгами <span>бесплатно</span></h1>
+          <p>Книгообмен — сообщество книголюбов. Дай книге вторую жизнь и найди новую историю!</p>
+          <a href="register.html" class="btn" id="startExchangeBtn">Начать обмен</a>
+        </div>
+        <div class="banner__image">
+          <img src="images/hero-books.jpg" alt="Люди обмениваются книгами" />
+        </div>
+      </div>
+    </section>
+
+    <section class="books" id="books">
+      <div class="container">
+        <h2>Популярные книги для обмена</h2>
+        <div class="books__grid">
+          <div class="books__card">
+            <img src="images/book-1.jpg" alt="Дым" class="books__img" />
+            <h3>Дым</h3>
+            <p class="author">Иван Тургенев</p>
+            <a href="#" class="btn-exchange" data-title="Дым">Хочу обменять →</a>
+          </div>
+          <div class="books__card">
+            <img src="images/book-2.jpg" alt="Анна Каренина" class="books__img" />
+            <h3>Анна Каренина</h3>
+            <p class="author">Лев Толстой</p>
+            <a href="#" class="btn-exchange" data-title="Анна Каренина">Хочу обменять →</a>
+          </div>
+          <div class="books__card">
+            <img src="images/book-3.jpg" alt="Вишнёвый сад" class="books__img" />
+            <h3>Вишнёвый сад</h3>
+            <p class="author">Антон Чехов</p>
+            <a href="#" class="btn-exchange" data-title="Вишнёвый сад">Хочу обменять →</a>
+          </div>
+          <div class="books__card">
+            <img src="images/book-4.jpg" alt="Подросток" class="books__img" />
+            <h3>Подросток</h3>
+            <p class="author">Фёдор Достоевский</p>
+            <a href="#" class="btn-exchange" data-title="Подросток">Хочу обменять →</a>
+          </div>
+          <div class="books__card">
+            <img src="images/book-5.jpg" alt="Собрание сочинений" class="books__img" />
+            <h3>Собрание сочинений</h3>
+            <p class="author">Александр Пушкин</p>
+            <a href="#" class="btn-exchange" data-title="Собрание сочинений">Хочу обменять →</a>
+          </div>
+          <div class="books__card">
+            <img src="images/book-6.jpg" alt="Дворянское гнездо" class="books__img" />
+            <h3>Дворянское гнездо</h3>
+            <p class="author">Иван Тургенев</p>
+            <a href="#" class="btn-exchange" data-title="Дворянское гнездо">Хочу обменять →</a>
+          </div>
+          <div class="books__card">
+            <img src="images/book-7.jpg" alt="В поисках сокровища" class="books__img" />
+            <h3>В поисках сокровища</h3>
+            <p class="author">Ася Лавринович</p>
+            <a href="#" class="btn-exchange" data-title="В поисках сокровища">Хочу обменять →</a>
+          </div>
+          <div class="books__card">
+            <img src="images/book-8.jpg" alt="Гордость и предубеждение" class="books__img" />
+            <h3>Гордость и предубеждение</h3>
+            <p class="author">Джейн Остен</p>
+            <a href="#" class="btn-exchange" data-title="Гордость и предубеждение">Хочу обменять →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="new-books">
+      <div class="container">
+        <h2>Новые книги</h2>
+        <div class="new-books__grid">
+          <div class="new-books__card">
+            <img src="images/book-9.jpg" alt="Любовь и ненависть" class="new-books__img" />
+            <h3>Любовь и ненависть</h3>
+            <p class="author">Анна Джейн</p>
+            <a href="#" class="new-btn-exchange" data-title="Любовь и ненависть">Хочу обменять →</a>
+          </div>
+          <div class="new-books__card">
+            <img src="images/book-10.jpg" alt="Первая любовь" class="new-books__img" />
+            <h3>Первая любовь</h3>
+            <p class="author">Иван Тургенев</p>
+            <a href="#" class="new-btn-exchange" data-title="Первая любовь">Хочу обменять →</a>
+          </div>
+          <div class="new-books__card">
+            <img src="images/book-11.jpg" alt="Ты моё счастье" class="new-books__img" />
+            <h3>Ты моё счастье</h3>
+            <p class="author">Ася Лавринович</p>
+            <a href="#" class="new-btn-exchange" data-title="Ты моё счастье">Хочу обменять →</a>
+          </div>
+          <div class="new-books__card">
+            <img src="images/book-12.jpg" alt="Только лучшее" class="new-books__img" />
+            <h3>Только лучшее</h3>
+            <p class="author">Даниэла Стил</p>
+            <a href="#" class="new-btn-exchange" data-title="Только лучшее">Хочу обменять →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container">
+        <h2>Почему выбирают Книгообмен?</h2>
+        <div class="benefits__grid">
+          <div class="benefits__card">
+            <h3>Книги не пылятся на полке</h3>
+            <p>Дайте прочитанным книгам вторую жизнь — пусть они радуют других читателей</p>
+          </div>
+          <div class="benefits__card">
+            <h3>Экономия бюджета</h3>
+            <p>Обменивайтесь бесплатно — никаких скрытых платежей и комиссий</p>
+          </div>
+          <div class="benefits__card">
+            <h3>Новые знакомства</h3>
+            <p>Находите единомышленников и обсуждайте любимые книги лично</p>
+          </div>
+          <div class="benefits__card">
+            <h3>Доступ к редким изданиям</h3>
+            <p>То, что давно не издают, можно найти у других книголюбов</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" id="steps">
+      <div class="container">
+        <h2>Как начать обмениваться?</h2>
+        <div class="steps__list">
+          <div class="steps__item">
+            <div class="steps__num">1</div>
+            <div class="steps__text">
+              <h3>Зарегистрируйтесь</h3>
+              <p>Создайте аккаунт за 2 минуты</p>
+            </div>
+          </div>
+          <div class="steps__item">
+            <div class="steps__num">2</div>
+            <div class="steps__text">
+              <h3>Добавьте книги</h3>
+              <p>Расскажите, чем готовы поделиться</p>
+            </div>
+          </div>
+          <div class="steps__item">
+            <div class="steps__num">3</div>
+            <div class="steps__text">
+              <h3>Договоритесь</h3>
+              <p>Найдите книгу и напишите владельцу</p>
+            </div>
+          </div>
+          <div class="steps__item">
+            <div class="steps__num">4</div>
+            <div class="steps__text">
+              <h3>Встретьтесь</h3>
+              <p>Обменяйтесь книгами!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__wrapper">
+          <div class="about__image">
+            <img src="images/cnigoobmen.png" alt="Книгообмен" />
+          </div>
+          <div class="about__content">
+            <h2>О нас</h2>
+            <p>Книгообмен родился из любви к книгам. Мы верим, что каждая книга должна найти своего читателя.</p>
+            <div class="stats">
+              <div class="stat">
+                <span>2500+</span>
+                <small>читателей</small>
+              </div>
+              <div class="stat">
+                <span>8000+</span>
+                <small>обменов</small>
+              </div>
+              <div class="stat">
+                <span>50+</span>
+                <small>городов</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__logo">Книгообмен</div>
+          <p>Обменивайтесь книгами с удовольствием</p>
+          <a href="tel:+78000001122" class="footer__phone">+7 800 000 11 22</a>
+        </div>
+        <div class="footer__copy">
+          <p>© 2026 Книгообмен. Все права защищены.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Личный кабинет - Книгообмен</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a href="index.html" class="header__logo">Книгообмен</a>
+        <nav class="header__nav">
+          <a href="index.html">Главная</a>
+          <a href="#" id="logoutBtn" class="header__login">Выйти</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="profile">
+      <div class="container">
+        <div class="profile__wrapper">
+          <div class="profile__avatar">
+            <img src="images/avatar-1.jpg" alt="Аватар" class="avatar-img" />
+          </div>
+          <div class="profile__info">
+            <h2>Личный кабинет</h2>
+            <div class="profile__field"><label>Имя:</label><span id="profileName"></span></div>
+            <div class="profile__field"><label>Email:</label><span id="profileEmail"></span></div>
+            <div class="profile__stats">
+              <h3>Мои обмены</h3>
+              <div class="exchange-history" id="exchangeHistory"><p>У вас пока нет обменов</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__logo">Книгообмен</div>
+          <p>Обменивайтесь книгами с удовольствием</p>
+          <a href="tel:+78000001122" class="footer__phone">+7 800 000 11 22</a>
+        </div>
+        <div class="footer__copy"><p>© 2026 Книгообмен. Все права защищены.</p></div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
